@@ -1,0 +1,35 @@
+{
+  "1400460321352585226": {
+    "1364527013494390785": [],
+    "1375730764376834108": [],
+    "1289536407836033087": [
+      {
+        "reason": "test",
+        "issued_by": "lorenzo1213231",
+        "timestamp": "2025-10-30T18:45:10.337977"
+      },
+      {
+        "reason": "test",
+        "issued_by": "lorenzo1213231",
+        "timestamp": "2025-10-30T18:45:22.143681"
+      },
+      {
+        "reason": "test",
+        "issued_by": "lorenzo1213231",
+        "timestamp": "2025-10-30T18:45:25.213160"
+      },
+      {
+        "reason": "in vocale",
+        "issued_by": "truce.baldanzi",
+        "timestamp": "2025-10-30T18:45:47.657178"
+      },
+      {
+        "reason": "sposta un utente senza motivazione",
+        "issued_by": "lorenzo1213231",
+        "timestamp": "2025-10-31T16:08:02.064221"
+      }
+    ],
+    "1153762294120058990": [],
+    "1346912592509145090": []
+  }
+}
